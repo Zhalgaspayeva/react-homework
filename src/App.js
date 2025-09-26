@@ -14,7 +14,7 @@ function AboutUs() {
         <div className="contacts">
           <h2 className="contacts-title">Персональная информация для связи</h2>
           <ul className="contacts-list">
-            <li>Email: example@gmail.com</li>
+            <li>Email: a_zhalgaspayeva@kbtu.kz</li>
             <li>
               GitHub:{" "}
               <a
@@ -25,7 +25,7 @@ function AboutUs() {
                 Zhalgaspayeva
               </a>
             </li>
-            <li>Telegram: @yourusername</li>
+            <li>Telegram: @zhlgspv</li>
           </ul>
         </div>
       </div>
